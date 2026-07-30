@@ -1,0 +1,10 @@
+{
+  "name": "freeastroapi-astrology",
+  "description": "Western, Vedic, and Chinese astrology calculations, charts, forecasts, and geocoding through FreeAstroAPI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "GabrielRw"
+  },
+  "homepage": "https://www.freeastroapi.com/docs/utilities/mcp",
+  "repository": "https://github.com/GabrielRw/freeastroapi-claude-plugin"
+}
