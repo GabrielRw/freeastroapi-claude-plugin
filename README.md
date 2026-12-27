@@ -1,8 +1,8 @@
 # FreeAstroAPI Astrology for Claude
 
 Use FreeAstroAPI's hosted MCP server from Claude Code. The plugin provides
-Western, Vedic, and Chinese astrology calculations, forecasts, chart data, and
-geocoding.
+Western, Vedic, and Chinese astrology calculations, forecasts, chart data, BaZi
+chart images, and geocoding.
 
 ## Requirements
 
@@ -35,6 +35,9 @@ In Claude Code, run `/mcp` to confirm that `freeastroapi` is connected.
 - Calculate a Western natal chart for a birth date, time, and location.
 - Compare two people with a Vedic compatibility reading.
 - Generate a BaZi chart and summarize the dominant elements.
+- Draw a BaZi chart as an image, with labels in English, Simplified Chinese, or
+  Traditional Chinese (`v1_chinese_bazi_chart`). If the birth time is unknown, say
+  so and the hour pillar stays blank.
 - Find the current transits for a natal chart.
 - Look up coordinates for a city before calculating a chart.
 
