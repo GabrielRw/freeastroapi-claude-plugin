@@ -1,7 +1,7 @@
 {
   "name": "freeastroapi-astrology",
-  "description": "Western, Vedic, and Chinese astrology calculations, charts, forecasts, and geocoding through FreeAstroAPI.",
-  "version": "1.0.0",
+  "description": "Western, Vedic, and Chinese astrology calculations, charts, BaZi chart images, forecasts, and geocoding through FreeAstroAPI.",
+  "version": "1.1.0",
   "author": {
     "name": "GabrielRw"
   },
